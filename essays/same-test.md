@@ -37,3 +37,5 @@ A page can load on a phone and still be too wide for the screen. When I added mo
 I don’t think I would start every small project by making a base class. If I only had one page to test, I’d probably write the test directly. On Carpool, the repetition made it pretty clear what the pages had in common. Once that part was in one place, it was easier to see what I still needed to test.
 
 ai help
+
+ChatGPT helped with the essay.
