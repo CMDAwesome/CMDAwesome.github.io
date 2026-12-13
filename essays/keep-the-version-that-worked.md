@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Keep the Version That Worked"
+title: "A Good Dish Isn't a Whole Meal"
 date: 2026-12-12
 published: true
 labels:
@@ -10,30 +10,28 @@ labels:
   - Git
 ---
 
-In osu!, a slider is a path you follow to the rhythm of a song. I’ve wanted to make a slider that starts with a readable shape and bends a little more each time the pattern comes back. The hard part is figuring out whether the later shape still makes sense when you’re playing at speed. If I change the path, the timing, and the preview settings all at once, I might like the result without knowing which change made it better. Working on Mānoa Carpool gave me three ways to approach that problem: make each experiment small enough to finish, keep enough history to run it again, and make it clear what another person can pick up.
+If everyone brings dessert and rice to a potluck, you can end up with really good dessert and really good rice, and still not have much of a meal. You want a mix. Someone brings the meat, someone else does a side, and people have room to decide what they want to make. But if I get excited and make the best version of a dish nobody needs, the party doesn’t get much better. That’s how I started thinking about my work on Mānoa Carpool. I could finish a branch and still make things harder for the team if it wasn’t clear how my work fit with everyone else’s.
 
-## Give the experiment a finish line
+## Agree on what needs doing
 
-Agile project management means planning work in small pieces, checking what actually happened, and adjusting the next piece instead of treating the first plan as final. Issue-driven project management is a way to put that into practice. Each piece has an issue that says what needs to change, who is doing it, and how the team will tell when it is done. The issue also gives the branch and its review somewhere to point back to.
+Agile project management means planning in small pieces, checking where things stand, and adjusting the next piece when the situation changes. Issue-driven project management is how we practiced that on Carpool. An issue records what needs to change, who is working on it, and how we’ll know when it’s done. On the [mobile testing issue](https://github.com/manoa-carpool/manoa-carpool/issues/164), that meant naming the devices we wanted to cover and checking whether the tests ran, instead of saying “make it work on phones.”
 
-On Carpool, [the mobile testing issue](https://github.com/manoa-carpool/manoa-carpool/issues/164) was a concrete piece of work. We could name the devices we wanted to cover and check whether the tests ran, instead of leaving the task as “make it work on phones.” The tests still had limits: a page fitting on a phone did not prove that every action on it felt good. That distinction matters for my slider experiment too. I’d make one issue for a single bend on a single phrase. I’d keep the timing fixed, record the original and the variation, and compare them at full speed. I could then decide whether to keep that bend, tone it down, or try a different one. I don’t need to plan the entire map to do that first test.
+For a potluck, I’d agree on who’s covering the main dish, sides, and dessert before anyone puts a lot of time into cooking. I wouldn’t tell everyone exactly what recipe to use. I’d give people room to do their thing while making sure the meal as a whole makes sense. If plans change and nobody can cover the main dish, that’s a reason to check in and change the plan, even if everyone else is already making something good.
 
-## Keep enough history to try it again
+## Keep a clear version of the plan
 
-Configuration management is keeping track of the files, versions, and settings that make up a working version of a project, so someone can recreate it or go back to it later. On Carpool, a useful test result belongs to a specific version of the app and its test configuration. If the branch changes after the test passes, I can’t assume the new combination passed too. That gives a Git commit more meaning than just a point in the history: it tells me what the result actually applies to.
+Configuration management means keeping track of the files, versions, and settings that make up a working version of a project. Git helped us do that on Carpool. A passing test tells me something about the specific commit and test setup that ran. If the branch changes afterward, I can’t assume the new version passed too.
 
-For the slider, I’d save the original map and the settings used to preview it before making a variation. Then I’d put the variation on a branch with a note about what changed. If a later bend looks worse, I can return to the last working shape without guessing which slider points I moved. It would also give someone else enough information to compare the same two versions and tell me where they lost track of the path. I’d keep that process light: one issue, two versions, and a short note about what I saw at full speed.
+The potluck version is one shared list that shows what people are actually bringing. If I’m considering another dish, I can try the recipe without quietly changing what everyone expects from me. If I decide to swap, I’d update the list so nobody is relying on an old version of the plan. The same principle applies to a branch: I want room to experiment, but the team needs to know what version is ready to rely on.
 
 ## Make the handoff visible
 
-Open-source software development is a way for people to work together on code they can inspect, with changes proposed and reviewed in the open. Before Carpool, I thought more about getting my own branch working than about what the next person needed to pick it up. During the UI redesign, I could finish a branch and still spend time waiting for work it depended on. I couldn’t always ask a teammate directly in that moment. If I kept adding to the branch while I waited, there was more for someone else to review and a bigger chance that my changes overlapped theirs.
+Open-source development lets people inspect a shared codebase and propose and review changes. GitHub gave us a place to do that, but it didn’t automatically make us good at coordinating. During the UI redesign, I could finish a branch and still be waiting on a teammate’s work. I couldn’t always message them right then. It was easy to get antsy and keep changing things, but that meant more for everyone else to review, and more chances for our work to overlap.
 
-Next time I’d put the handoff in the issue: what’s ready to review, what it’s waiting on, and which parts of the code I’m changing. I’d keep new experiments on a separate branch and leave the review branch alone unless I found something that had to be fixed before it could merge. That gives me somewhere to keep working without making the next person review a moving target.
+Next time I’d leave a note on the issue about what’s ready, what’s blocked, and which parts I’m changing. If I want to keep experimenting, I’d do it on a separate branch and leave the version someone is reviewing alone unless a fix really needs to go in. It’s like telling the group what dish I’ve committed to bring before I start trying extra recipes. I can put as much effort as I want into an experiment without making everyone else plan around it.
 
-I could use the same approach if I make an osu! map with someone else. If they’re adjusting the timing and I’m trying new slider shapes, I’d agree on which phrase I’m touching, tell them which version is ready to play, and keep experiments separate until we’re both ready to combine them. They shouldn’t have to wait for me to be online to know which version to try.
-
-Before I change the next part of a map, I want to be able to answer three questions: what am I testing, can I get back to the version that worked, and does anyone else know what’s ready? Those questions are useful even when there’s no website to deploy.
+The thing I didn’t expect to learn from GitHub was how much the quality of my own work depended on the handoff. I still want to make the best thing I can. I also want to make sure it’s something the group actually needs and that people know when they can count on it.
 
 ## ai help
 
-ChatGPT helped draft this essay from my project notes and our conversation, and checked it against the assignment criteria.
+ChatGPT helped draft this essay from my Carpool notes and the potluck analogy I described, and checked it against the assignment criteria.
