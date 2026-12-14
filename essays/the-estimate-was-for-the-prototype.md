@@ -32,6 +32,6 @@ Next time I’d put the estimate in the issue before starting, and write down wh
 
 ## AI help
 
-The #229 issue log lists Claude Opus 5.5 for the redesign work and GPT 6.3 Astra for the pre-merge audit. It records all 11 hours and 37 minutes of coding as AI-assisted, plus three of the 15 non-coding minutes. Those are portions of the total, not extra hours. I asked ChatGPT to record the one-hour Profile and three-hour redesign split described above. I decided how to split the time; the assistant helped record it. Across the redesign and effort tracking, I used a mix of Claude Opus 5.5, Gemini Neon, GPT 6.2 Sol, and GPT 6.3 Astra. The available log does not separately time drafting the prompt, model generation, and verification for that exchange. I can’t give an accurate minute breakdown for it.
+I used Claude Opus 5.5 for most UI changes, GPT 6.2 Sol for most testing and audits, and Gemini Neon for most planning. The #229 issue log also lists GPT 6.3 Astra for the pre-merge audit. The log records all 11 hours and 37 minutes of coding as AI-assisted, plus three of the 15 non-coding minutes. Those are portions of the total, not extra hours. I asked ChatGPT to record the one-hour Profile and three-hour redesign split described above. I decided how to split the time; the assistant helped record it. I didn’t record the exact model for that exchange or track prompting, generation, and verification separately.
 
 ChatGPT helped draft this essay from my issue logs and notes.
