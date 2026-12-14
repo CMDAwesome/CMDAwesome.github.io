@@ -32,6 +32,8 @@ Next time I’d put the estimate in the issue before starting, and write down wh
 
 ## AI help
 
-I used Claude Opus 5.5 for most UI changes, GPT 6.2 Sol for most testing and audits, and Gemini Neon for most planning. The #229 issue log also lists GPT 6.3 Astra for the pre-merge audit. The log records all 11 hours and 37 minutes of coding as AI-assisted, plus three of the 15 non-coding minutes. Those are portions of the total, not extra hours. For effort tracking, I used OpenAI’s ChatGPT to record the split described above. A representative version of my request is: “Log one coding hour on #190 and three on #143.” I supplied the allocation; ChatGPT recorded it. I didn’t record the exact model for that exchange or time prompting, generation, and verification separately.
+I used Claude Opus 5.5 for most UI changes, GPT 6.2 Sol for most testing and audits, and Gemini Neon for most planning. The #229 issue log also lists GPT 6.3 Astra for the pre-merge audit. The log records all 11 hours and 37 minutes of coding as AI-assisted, plus three of the 15 non-coding minutes. Those are portions of the total, not extra hours.
+
+For effort tracking, I used OpenAI’s ChatGPT to record the split described above. A representative version of my request is: “Log one coding hour on #190 and three on #143.” I supplied the allocation. I kept the split ChatGPT recorded after checking that the GitHub issues matched my request: one coding hour on #190 and about three on #143. I didn’t record the exact model for that exchange or time prompting, generation, and verification separately.
 
 ChatGPT helped draft this essay from my issue logs and notes.
