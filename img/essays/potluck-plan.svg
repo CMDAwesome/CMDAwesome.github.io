@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 312" role="img" aria-labelledby="title desc">
+<title id="title">A good dish isn't a whole meal</title><desc id="desc">Two illustrative potluck menus. Without coordination there is rice and two desserts. With coordination there is a main dish, a side, and a dessert.</desc>
+<rect width="800" height="312" rx="24" fill="#f6f1e9"/>
+<g font-family="system-ui, sans-serif" fill="#242820">
+<text x="32" y="48" font-size="29" font-weight="700">Same effort, different meal</text>
+<rect x="28" y="69" width="360" height="214" rx="16" fill="#fff" stroke="#dfcdb9"/>
+<rect x="412" y="69" width="360" height="214" rx="16" fill="#fff" stroke="#c2d5c3"/>
+<text x="49" y="105" font-size="21" font-weight="700">Everyone picks separately</text>
+<text x="433" y="105" font-size="21" font-weight="700">We agree on what’s needed</text>
+<g font-size="19"><text x="80" y="144">Rice</text><text x="80" y="178">Dessert</text><text x="80" y="212">Another dessert</text><text x="464" y="144">Main dish</text><text x="464" y="178">Side</text><text x="464" y="212">Dessert</text></g>
+<g fill="#a95d36"><circle cx="60" cy="138" r="7"/><circle cx="60" cy="172" r="7"/><circle cx="60" cy="206" r="7"/></g>
+<g fill="#367153"><circle cx="444" cy="138" r="7"/><circle cx="444" cy="172" r="7"/><circle cx="444" cy="206" r="7"/></g>
+<path d="M48 229H368M432 229H752" stroke="#deded6"/>
+<g font-size="18" font-weight="600"><text x="49" y="257" fill="#753719">Nobody covered the main dish.</text><text x="433" y="257" fill="#285d40">Everyone still chooses their recipe.</text></g>
+</g></svg>
