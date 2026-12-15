@@ -13,8 +13,8 @@ labels:
 If everyone brings dessert and rice to a potluck, you can end up with really good dessert and really good rice, and still not have much of a meal. You want a mix. Someone brings the meat, someone else does a side, and people have room to decide what they want to make. But if I get excited and make the best version of a dish nobody needs, the party doesn’t get much better. That’s how I started thinking about my work on Mānoa Carpool. I could finish a branch and still make things harder for the team if it wasn’t clear how my work fit with everyone else’s.
 
 <figure>
-  <img src="{{ '/img/essays/potluck-plan.svg' | relative_url }}" alt="Two example potluck menus: rice and two desserts leave the main dish uncovered; an agreed plan covers a main dish, a side, and dessert." style="width:100%;max-width:800px;height:auto;">
-  <figcaption>Three people can bring three good dishes and still miss the main dish. Agreeing on what’s needed leaves everyone free to choose what to make.</figcaption>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Korean_potluck.jpg/960px-Korean_potluck.jpg" alt="An outdoor potluck table with trays of grilled meat, noodles, greens, and vegetables." width="960" height="651" style="display:block;width:100%;max-width:760px;height:auto;" decoding="async" referrerpolicy="no-referrer">
+  <figcaption><a href="https://commons.wikimedia.org/wiki/File:Korean_potluck.jpg">Korean potluck</a> by Freedom4U, via Wikimedia Commons (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).</figcaption>
 </figure>
 
 ## Agree on what needs doing
@@ -22,6 +22,8 @@ If everyone brings dessert and rice to a potluck, you can end up with really goo
 Agile project management means planning in small pieces, checking where things stand, and adjusting the next piece when the situation changes. Issue-driven project management is how we practiced that on Carpool. An issue records what needs to change, who is working on it, and how we’ll know when it’s done. On the [mobile testing issue](https://github.com/manoa-carpool/manoa-carpool/issues/164), that meant naming the devices we wanted to cover and checking whether the tests ran, instead of saying “make it work on phones.”
 
 That difference matters when a task changes hands. If the issue names the devices and the behavior to check, the next person has something they can verify. If it just says “make it work,” they have to guess what I meant by “work.” I can still change the plan after we learn something new, but the issue gives me a place to explain what changed and why.
+
+The mobile issue also spelled out what the test was supposed to catch. We used Playwright to emulate an iPhone 15 and a Pixel 7 and check that the page didn’t scroll sideways. That narrowed the job to something we could run again after a change. A pass didn’t tell us that every screen worked on every physical phone, and it didn’t tell us whether the app felt easy to use. It told us that the layout met one specific condition on those two setups. That was a much better starting point for deciding what to test next.
 
 For a potluck, I’d agree on who’s covering the main dish, sides, and dessert before anyone puts a lot of time into cooking. I wouldn’t tell everyone exactly what recipe to use. I’d give people room to do their thing while making sure the meal as a whole makes sense. If plans change and nobody can cover the main dish, that’s a reason to check in and change the plan, even if everyone else is already making something good.
 
@@ -41,6 +43,8 @@ The part I underestimated was that being done on my end didn’t mean someone el
 
 Next time I’d leave a note on the issue about what’s ready, what’s blocked, and which parts I’m changing. If I want to keep experimenting, I’d do it on a separate branch and leave the version someone is reviewing alone unless a fix really needs to go in. It’s like telling the group what dish I’ve committed to bring before I start trying extra recipes. I can put as much effort as I want into an experiment without making everyone else plan around it.
 
+If I were leaving that handoff today, I’d separate what someone can try now from what I’d like to change later. I’d also say if their work needs to land before mine. That would give a teammate a reason to review now or a reason to wait, instead of leaving them to infer it from the latest push.
+
 ## Use both ideas outside a web app
 
 I’d use both ideas on a non-web project too. Say a teammate and I were building a command-line tool that organizes a folder of photos. I’d put the first useful feature in its own issue: show where files would go without moving them. We’d agree on who owns it and test it on a folder of sample files before planning the next feature. When that version is ready, I’d label the tested revision and save the test files and settings with it, so my teammate can reproduce the result. If I want to try a different naming scheme, I can experiment on another branch while the tested version stays the same.
@@ -51,4 +55,4 @@ The thing I didn’t expect to learn from GitHub was how much the quality of my 
 
 ## AI assistance
 
-ChatGPT drafted, edited, and checked this essay against the assignment criteria using my Carpool notes and the potluck analogy I described. It also made the illustration.
+ChatGPT drafted, edited, and checked this essay against the assignment criteria using my Carpool notes and the potluck analogy I described.
