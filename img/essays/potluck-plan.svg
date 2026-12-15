@@ -11,5 +11,5 @@
 <g fill="#a95d36"><circle cx="60" cy="138" r="7"/><circle cx="60" cy="172" r="7"/><circle cx="60" cy="206" r="7"/></g>
 <g fill="#367153"><circle cx="444" cy="138" r="7"/><circle cx="444" cy="172" r="7"/><circle cx="444" cy="206" r="7"/></g>
 <path d="M48 229H368M432 229H752" stroke="#deded6"/>
-<g font-size="18" font-weight="600"><text x="49" y="257" fill="#753719">Nobody covered the main dish.</text><text x="433" y="257" fill="#285d40">Everyone still chooses their recipe.</text></g>
+<g font-size="18" font-weight="600"><text x="49" y="257" fill="#753719">Nobody covered the main dish.</text><text x="433" y="257" fill="#285d40">Everyone chooses a recipe.</text></g>
 </g></svg>
