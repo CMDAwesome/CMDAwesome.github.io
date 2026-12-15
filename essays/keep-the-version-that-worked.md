@@ -26,12 +26,14 @@ The potluck version is one shared list that shows what people are actually bring
 
 ## Make the handoff visible
 
-Open-source development lets people inspect a shared codebase and propose and review changes. GitHub gave us a place to do that, but it didn’t automatically make us good at coordinating. During the UI redesign, I could finish a branch and still be waiting on a teammate’s work. I couldn’t always message them right then. It was easy to get antsy and keep changing things, but that meant more for everyone else to review, and more chances for our work to overlap.
+GitHub gave us a place to propose and review changes, but it didn’t automatically make us good at coordinating. During the UI redesign, I could finish a branch and still be waiting on a teammate’s work. I couldn’t always message them right then. It was easy to get antsy and keep changing things, but that meant more for everyone else to review, and more chances for our work to overlap.
 
 Next time I’d leave a note on the issue about what’s ready, what’s blocked, and which parts I’m changing. If I want to keep experimenting, I’d do it on a separate branch and leave the version someone is reviewing alone unless a fix really needs to go in. It’s like telling the group what dish I’ve committed to bring before I start trying extra recipes. I can put as much effort as I want into an experiment without making everyone else plan around it.
 
+I’d use both ideas on a non-web project too. Say a teammate and I were building a command-line tool that organizes a folder of photos. I’d put the first useful feature in its own issue: show where files would go without moving them. We’d agree on who owns it and test it on a folder of sample files before planning the next feature. When that version is ready, I’d label the tested revision and save the test files and settings with it, so my teammate can reproduce the result. If I want to try a different naming scheme, I can experiment on another branch while the tested version stays the same.
+
 The thing I didn’t expect to learn from GitHub was how much the quality of my own work depended on the handoff. I still want to make the best thing I can. I also want to make sure it’s something the group actually needs and that people know when they can count on it.
 
-## ai help
+## AI assistance
 
-ChatGPT helped draft this essay from my Carpool notes and the potluck analogy I described, and checked it against the assignment criteria.
+ChatGPT drafted, edited, and checked this essay against the assignment criteria using my Carpool notes and the potluck analogy I described.
