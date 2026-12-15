@@ -6,7 +6,7 @@
 <rect x="28" y="69" width="360" height="214" rx="16" fill="#fff" stroke="#dfcdb9"/>
 <rect x="412" y="69" width="360" height="214" rx="16" fill="#fff" stroke="#c2d5c3"/>
 <text x="49" y="105" font-size="21" font-weight="700">Everyone picks separately</text>
-<text x="433" y="105" font-size="21" font-weight="700">We agree on what’s needed</text>
+<text x="433" y="105" font-size="21" font-weight="700">We agree on the menu</text>
 <g font-size="19"><text x="80" y="144">Rice</text><text x="80" y="178">Dessert</text><text x="80" y="212">Another dessert</text><text x="464" y="144">Main dish</text><text x="464" y="178">Side</text><text x="464" y="212">Dessert</text></g>
 <g fill="#a95d36"><circle cx="60" cy="138" r="7"/><circle cx="60" cy="172" r="7"/><circle cx="60" cy="206" r="7"/></g>
 <g fill="#367153"><circle cx="444" cy="138" r="7"/><circle cx="444" cy="172" r="7"/><circle cx="444" cy="206" r="7"/></g>
