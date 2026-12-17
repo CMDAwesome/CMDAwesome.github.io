@@ -60,6 +60,6 @@ I’d keep the first test folder small: a couple of photos with different names 
 
 The thing I didn’t expect to learn from GitHub was how much the quality of my own work depended on the handoff. I still want to make the best thing I can. I also want to make sure it’s something the group actually needs and that people know when they can count on it.
 
-## AI assistance
+## ChatGPT Review
 
 ChatGPT drafted, edited, and checked this essay against the assignment criteria using my Carpool notes and the potluck analogy I described. Claude Opus reviewed an earlier draft. Claude Opus 5.5 and Gemini 4 Neon independently checked the essay against the assignment before the final edits.
