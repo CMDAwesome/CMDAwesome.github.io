@@ -62,4 +62,4 @@ The thing I didn’t expect to learn from GitHub was how much the quality of my 
 
 ## ChatGPT Review
 
-ChatGPT drafted, edited, and checked this essay against the assignment criteria using my Carpool notes and the potluck analogy I described. Claude Opus reviewed an earlier draft. Claude Opus 5.5 and Gemini 4 Neon independently checked the essay against the assignment before the final edits.
+ChatGPT checked this essay against the assignment criteria using my Carpool notes and the potluck analogy I described. Claude Opus reviewed an earlier draft. Claude Opus 5.5 and Gemini 4 Neon independently checked the essay against the assignment before the final edits.
