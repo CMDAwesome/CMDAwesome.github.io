@@ -14,7 +14,7 @@ labels:
 
 Asking smart questions matters for a practical reason: I want an answer that actually helps. Investigating first might solve the problem before I even need to ask. If it does not, it helps me explain what happened, what I expected, and what I already tried. That saves time and keeps frustration down for everyone involved.
 
-[Eric S. Raymond and Rick Moen's guide to asking questions](https://www.catb.org/~esr/faqs/smart-questions.html) emphasizes preparation, specific descriptions, and useful evidence. In programming, that means sharing relevant code, exact errors, and the input that triggers the problem. A huge code dump can still hide the issue. Even an AI cannot reliably figure out what I mean from nine vague words without background information.
+[Eric S. Raymond and Rick Moen's guide to asking questions](https://github.com/xiaolai/How-To-Ask-Questions-The-Smart-Way/blob/fff500b520232691844e6de69d18b384f9ed7233/How-To-Ask-Questions-The-Smart-Way.md) emphasizes preparation, specific descriptions, and useful evidence. In programming, that means sharing relevant code, exact errors, and the input that triggers the problem. A huge code dump can still hide the issue. Even an AI cannot reliably figure out what I mean from nine vague words without background information.
 
 ![A focused question provides code, observations, and prior attempts, helping an answerer investigate. A vague question requires clarification first.]({{ '/img/question-context.svg' | relative_url }})
 

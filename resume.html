@@ -19,7 +19,8 @@ layout: home
         {% for entry in site.data.bio.education %}
         <div class="mb-4">
           <p class="lead mb-1">{{ entry.institution | escape }}</p>
-          {% if entry.studyType %}<p class="mb-1">{{ entry.studyType | escape }}{% if entry.area %}, {{ entry.area | escape }}{% endif %}</p>{% endif %}
+          {% if entry.studyType or entry.area %}<p class="mb-1">{% if entry.studyType %}{{ entry.studyType | escape }}{% if entry.area %}, {% endif %}{% endif %}{{ entry.area | escape }}</p>{% endif %}
+          {% if entry.expectedGraduation %}<p class="mb-1">Expected graduation: {{ entry.expectedGraduation | escape }}</p>{% endif %}
           {% if entry.startDate %}<p class="mb-1">{{ entry.startDate | append: '-01' | date: "%B %Y" }} – {% if entry.endDate %}{{ entry.endDate | append: '-01' | date: "%B %Y" }}{% else %}Present{% endif %}</p>{% endif %}
           {% if entry.courses.size > 0 %}<p class="mb-1">Coursework: {{ entry.courses | join: ', ' | escape }}</p>{% endif %}
           {% for honor in entry.honors %}<p class="mb-1">{{ honor | escape }}</p>{% endfor %}

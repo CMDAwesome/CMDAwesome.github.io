@@ -10,9 +10,9 @@ labels:
   - Artificial Intelligence
 ---
 
-## Repeating the Same Structures
+## Repeating the same structures
 
-I think frontend UI frameworks are starting to feel outdated in the modern era of AI. At the same time, for all things in the software engineering field, you want to know what you’re looking at. In this case, there’s also an underlying understanding of systems that you can carry into other areas.
+Writing repetitive front-end code by hand can feel less necessary when AI can generate a first pass. But you still need to understand what the code does. What I learned from Bootstrap is the difference between knowing how a page is put together and deciding what it should do.
 
 In general, I thought HTML was very repetitive. CSS was also kind of repetitive in terms of what we were trying to accomplish: write the same thing over and over again, and then tweak something by a hundred pixels until it looks nice. At the end of the day, it felt like the tools served whoever had the better vision, not necessarily whoever was “better” at coding HTML.
 
@@ -20,11 +20,9 @@ That doesn’t mean I found the syntax intuitive. HTML and Bootstrap felt very s
 
 Bootstrap was nice because buttons, for example, are used on so many websites. Having something that makes it easy to add a styled button is useful. It lowered that confusing, cluttered feeling by giving me an existing structure to work with. I still had to learn its conventions, but I didn’t have to figure out every visual detail myself.
 
-## A Website Has a Purpose
+## A website has a purpose
 
-For the assignments, it was pretty clear that the scope was very, very well defined and narrow. That makes sense when you’re learning something new for the first time. Bootstrap provided a simple structure that was useful for our specific use case.
-
-I think there’s a reason most of the projects we’ve implemented so far kind of look the same. The restaurant sites we made for assignments 34 through 36 had similar layouts. Honestly, that’s what’s expected, because the website is about portraying information about food and location, not finding the sickest way to render a video file alongside some magical interface.
+In a series of exercises, we built restaurant sites with a narrow goal: show visitors the food and help them find the restaurant. With Bootstrap, the sites ended up looking similar. That made sense. A visitor looking for a menu or the address doesn’t need a new kind of interface.
 
 ![Restaurant website with navigation above a large food image]({{ '/img/ui-frameworks/restaurant.jpg' | relative_url }})
 
@@ -32,7 +30,7 @@ I think there’s a reason most of the projects we’ve implemented so far kind 
 
 What are websites really for most of the time? Often, just simple, guided information about the thing you’re making the website for. A familiar layout makes sense when the visitor wants to find a menu or figure out where the restaurant is. Within that scope, reusing a structure is useful. The similarities between our websites weren’t necessarily a failure of imagination.
 
-## Breaking Out of the Mold
+## Breaking out of the mold
 
 Apparently, I’m not the only person who has found HTML a little boring. One Reddit exchange I came across captures that feeling pretty well. Someone asks what fun or interesting things they can do with HTML5, and a reply says, “Nothing. You’re done.”
 
@@ -54,7 +52,7 @@ What interests me is the relationship between understanding familiar styling tec
 
 Ultimately, I think personal scope and vision guide what you make. Technical understanding gives you more material to work with.
 
-## Understanding the Broad Strokes
+## Understanding the broad strokes
 
 With the advent of AI, you can ask it to make interactive web pages about complex topics much more quickly than most people would be willing to build them manually. At least, that has been my impression.
 

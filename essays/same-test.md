@@ -32,10 +32,10 @@ Here, `make` is a small function that creates whichever page object we’re chec
 
 ## Then I tried it on a phone
 
-A page can load on a phone and still be too wide for the screen. When I added mobile checks, I could keep the same list of pages and add a check for sideways scrolling. I didn’t need to rewrite how the test gets to each page. I did still need to decide what counted as a mobile problem, and a page fitting the screen doesn’t tell me whether someone can actually find a ride on it. That still needs a test that does the search.
+A page can load on a phone and still be too wide for the screen. When I added mobile checks for an emulated iPhone 15 and Pixel 7, I could keep the same list of pages and add a check for sideways scrolling. The [availability test in the Carpool repo](https://github.com/manoa-carpool/manoa-carpool/blob/1138e5b/tests/availability.spec.ts) shows how the checks fit together. I didn’t need to rewrite how the test gets to each page. I did still need to decide what counted as a mobile problem, and a page fitting the screen doesn’t tell me whether someone can actually find a ride on it. That still needs a test that does the search.
 
 I don’t think I would start every small project by making a base class. If I only had one page to test, I’d probably write the test directly. On Carpool, the repetition made it pretty clear what the pages had in common. Once that part was in one place, it was easier to see what I still needed to test.
 
-ai help
+## AI assistance
 
 ChatGPT helped with the essay.

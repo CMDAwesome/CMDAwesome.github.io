@@ -11,8 +11,8 @@ labels:
 ---
 
 <figure class="my-4 text-center">
-  <img src="../img/typescript-under-pressure.png" alt="A man sweating heavily—a reaction image illustrating the pressure of timed coding exercises." width="225" height="225" style="max-width: 100%; height: auto;">
-  <figcaption class="text-muted mt-2">Me trying to stay calm during a timed coding exercise.</figcaption>
+  <a href="../img/projects/common-prefix-playground.png"><img src="../img/projects/common-prefix-playground.png" alt="TypeScript Playground showing a common prefix function and its two test outputs." class="img-fluid border rounded"></a>
+  <figcaption class="text-muted mt-2">A practice example: <a href="../projects/longest-common-prefix.html">finding a common prefix</a> and checking the output in the TypeScript Playground.</figcaption>
 </figure>
 
 ## A familiar language with less friction
