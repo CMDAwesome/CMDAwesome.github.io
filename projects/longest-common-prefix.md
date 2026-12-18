@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/longest-common-prefix.svg
+image: img/projects/common-prefix-playground.png
 title: "Finding a Common Prefix"
 date: 2026-09-16
 published: true
@@ -12,7 +12,10 @@ labels:
 summary: "A guided programming exercise comparing strings one character at a time with nested loops."
 ---
 
-<img src="../img/longest-common-prefix.svg" alt="The words flower, flow, and flight share the prefix fl" width="400" class="img-fluid">
+<figure class="figure">
+  <a href="../img/projects/common-prefix-playground.png"><img src="../img/projects/common-prefix-playground.png" alt="My longestCommonPrefix function in the TypeScript Playground. The Logs panel shows &quot;fl&quot; for flower, flow, and flight, and an empty string for dog, racecar, and car." class="img-fluid border rounded"></a>
+  <figcaption class="figure-caption">My function running in the TypeScript Playground: <code>flower</code>, <code>flow</code>, and <code>flight</code> return <code>"fl"</code>, and <code>dog</code>, <code>racecar</code>, and <code>car</code> return an empty string.</figcaption>
+</figure>
 
 ## Comparing strings by position
 
@@ -43,4 +46,4 @@ function longestCommonPrefix(strs: string[]): string {
 }
 ```
 
-*AI provided step-by-step guidance and helped prepare this write-up and illustration. This is a learning exercise, not a standalone application.*
+*AI provided step-by-step guidance and helped prepare this write-up. This is a learning exercise, not a standalone application.*

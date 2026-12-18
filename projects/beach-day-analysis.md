@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/beach-day-analysis.svg
+image: img/projects/beach-day-playground.png
 title: "Beach Day Analysis in TypeScript"
 date: 2026-09-17
 published: true
@@ -12,7 +12,10 @@ labels:
 summary: "A programming exercise using typed beach observations to explore find, slice, and every."
 ---
 
-<img src="../img/beach-day-analysis.svg" alt="Illustration of temperature observations and an 80-degree threshold" width="400" class="img-fluid">
+<figure class="figure">
+  <a href="../img/projects/beach-day-playground.png"><img src="../img/projects/beach-day-playground.png" alt="My temperatureBreakthrough function in the TypeScript Playground with six records at 78, 80, 79, 82, 84, and 85 degrees. The Logs panel shows Waimea Bay at 82." class="img-fluid border rounded"></a>
+  <figcaption class="figure-caption">My <code>temperatureBreakthrough</code> function running in the TypeScript Playground with a threshold of 80. The temperatures and Waimea Bay come from the exercise. The other beach names and the wave heights weren't recorded with this write-up, so those records use placeholder names and leave out wave height.</figcaption>
+</figure>
 
 ## Questions about a small dataset
 
@@ -40,4 +43,4 @@ function temperatureBreakthrough(
 }
 ```
 
-*AI assisted with debugging and this write-up. The illustration depicts the sample data.*
+*AI assisted with debugging and this write-up.*

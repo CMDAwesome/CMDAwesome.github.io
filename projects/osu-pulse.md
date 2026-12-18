@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/osu-pulse.svg
+image: img/projects/osu-pulse-popup.png
 title: "osu! Pulse"
 date: 2026-09-02
 published: true
@@ -12,7 +12,10 @@ labels:
 summary: "An AI-assisted Firefox and Zen extension project for tracking changes in osu! activity."
 ---
 
-<img src="../img/osu-pulse.svg" alt="Illustration of osu! Pulse tracking activity changes" width="400" class="img-fluid">
+<figure class="figure">
+  <a href="../img/projects/osu-pulse-popup.png"><img src="../img/projects/osu-pulse-popup.png" alt="The osu! Pulse extension popup with sample activity for beatmap favorites, mutual connections, followers, and mapping subscribers." width="350" class="img-fluid border rounded"></a>
+  <figcaption class="figure-caption">The actual extension popup running in an offline preview with synthetic data. No osu! account or live API was connected.</figcaption>
+</figure>
 
 ## Bringing activity changes into view
 
@@ -30,4 +33,4 @@ The project illustrates why a notification feature involves more than displaying
 
 The source repository is currently private. The package is documented as an unsigned local build, so this page does not claim a public release or independently verified production reliability.
 
-*The image is a conceptual illustration, not a screenshot. AI assisted with the extension and this portfolio write-up.*
+*AI assisted with the extension and this portfolio write-up.*

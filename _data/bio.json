@@ -19,6 +19,16 @@
     ],
     "email": "roberjmkeyes@gmail.com"
   },
+  "skills": [
+    {
+      "name": "Languages and frameworks",
+      "keywords": ["TypeScript", "React", "Next.js"]
+    },
+    {
+      "name": "Testing and tools",
+      "keywords": ["Playwright", "Git", "GitHub", "GitHub Actions"]
+    }
+  ],
   "interests": [
     {
       "name": "Software Engineering"
